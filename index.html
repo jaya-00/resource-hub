@@ -237,7 +237,7 @@
   <section class="page" id="bulletin">
     <h2>Bulletin</h2>
     <div class="inner">
-      <p class="lead">Leave a note for the upper school! Notes are up to 140 characters and are read by a teacher before they appear. Keep it kind.</p>
+      <p class="lead">Leave a note for the upper school. Notes are up to 140 characters and are read by a teacher before they appear. Keep it kind.</p>
       <div class="actions"><a class="btn" id="post-link" href="#" target="_blank" rel="noopener" hidden>Post a note</a><span class="btn soon" id="post-soon" aria-disabled="true">Posting opens soon</span></div>
       <p class="sample-note" id="sample-note" hidden>These are sample notes.</p>
       <div class="board" id="board" aria-live="polite"></div>
@@ -289,7 +289,7 @@
   // In the Google Doc: File > Share > Publish to web > Embed > Publish,
   // then copy ONLY the address inside src="..." (it ends with /pub?embedded=true).
   // ============================================================
-  var REGS_EMBED_URL = "https://docs.google.com/document/d/e/2PACX-1vSsMGmyMQoZVgAMR21yRxOAxF7PaK-_9v1KOmN3ynpB_3O89b4PuhnDEOkXD5YqJqSW6REE8MzhP0my/pub?embedded=true";
+  var REGS_EMBED_URL = "https://docs.google.com/document/d/e/2PACX-1vRcQtN8J1QY70Fw5yk1loIj2R14urFprcJGIasNn7hhXKjM2j5GTATida5kYCXqSTl758NVp55jWYyS/pub?embedded=true";
 
   // ---- OTHER EMBEDS ----
   // Lost and found: paste your Drive folder's ID (the long text after /folders/ in its link). Folder must be shared as "Anyone with the link: Viewer".
@@ -312,17 +312,21 @@
   var LUNCH_DAYS = [
   {
     "tab": "Mon",
-    "name": "Monday, November 9",
+    "name": "Monday, November 16",
     "stations": [
       [
         "Soups",
         [
           [
-            "Chicken Noodle Soup",
+            "Beef and Bean Chili",
+            "Trattoria"
+          ],
+          [
+            "Creamy Tomato-Basil Soup",
             "Ladle & Co."
           ],
           [
-            "Vegetable Barley Soup",
+            "Thai Coconut Chicken Noodle Soup",
             "Ladle & Co."
           ]
         ]
@@ -331,171 +335,23 @@
         "Salads",
         [
           [
-            "Coleslaw",
+            "Pesto Pasta Salad",
             "The Classic Cuts Deli®"
           ],
           [
-            "Build-Your-Own Tex-Mex Salad",
+            "Build-Your-Own Harvest Salad",
             "Improvisations®"
           ],
           [
-            "Spiced Lentil Salad",
+            "Chili Lo Mein Noodle Salad",
             "Improvisations®"
           ],
           [
-            "Southwestern Pasta Salad",
+            "Tuna Salad with Sweet Relish",
             "The Classic Cuts Deli®"
           ],
           [
-            "Curried Autumn Freekeh Salad",
-            "Improvisations®"
-          ]
-        ]
-      ],
-      [
-        "Deli",
-        [
-          [
-            "Corned Beef",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Havarti Cheese",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Swiss Cheese",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Black Bean Hummus",
-            "The Classic Cuts Deli®"
-          ]
-        ]
-      ],
-      [
-        "Entrées",
-        [
-          [
-            "Pasta with Marinara (GF)",
-            "Free Style™"
-          ],
-          [
-            "Italian-Marinated Chicken Breast",
-            "Trattoria"
-          ],
-          [
-            "Grilled Eggplant Baked Ziti",
-            "Uncharted"
-          ],
-          [
-            "Rotisserie Citrus Turkey Breast",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "House-Roasted Herbed Chicken",
-            "Free Style™"
-          ],
-          [
-            "Baked Ziti with Chicken",
-            "Uncharted"
-          ],
-          [
-            "Ham and Cheese Sandwich",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Soy Sauce-Roasted Tofu (GF)",
-            "Improvisations®"
-          ]
-        ]
-      ],
-      [
-        "Sides and Vegetables",
-        [
-          [
-            "Steamed Squash with Red Peppers",
-            "Uncharted, Free Style™"
-          ],
-          [
-            "Pasta",
-            "Trattoria"
-          ],
-          [
-            "Roasted Vegetables",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Marinara Sauce",
-            "Trattoria"
-          ],
-          [
-            "Steamed Snow Peas",
-            "Trattoria"
-          ],
-          [
-            "Strawberry Kiwi Juice",
-            "Splashes"
-          ]
-        ]
-      ],
-      [
-        "Desserts",
-        [
-          [
-            "Grapefruit",
-            "Improvisations®"
-          ],
-          [
-            "100% Apple Juice",
-            "Splashes"
-          ],
-          [
-            "Honeydew",
-            "Improvisations®"
-          ]
-        ]
-      ]
-    ]
-  },
-  {
-    "tab": "Tue",
-    "name": "Tuesday, November 10",
-    "stations": [
-      [
-        "Soups",
-        [
-          [
-            "Chicken Noodle Soup",
-            "Ladle & Co."
-          ],
-          [
-            "Vegetable Barley Soup",
-            "Ladle & Co."
-          ]
-        ]
-      ],
-      [
-        "Salads",
-        [
-          [
-            "Coleslaw",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Build-Your-Own Tex-Mex Salad",
-            "Improvisations®"
-          ],
-          [
-            "Spiced Lentil Salad",
-            "Improvisations®"
-          ],
-          [
-            "Southwestern Pasta Salad",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Curried Autumn Freekeh Salad",
+            "Sweet Autumn Kale Salad",
             "Improvisations®"
           ]
         ]
@@ -504,11 +360,11 @@
         "Deli",
         [
           [
-            "Corned Beef",
+            "Pepperoni",
             "The Classic Cuts Deli®"
           ],
           [
-            "Havarti Cheese",
+            "Pepper Jack Cheese",
             "The Classic Cuts Deli®"
           ],
           [
@@ -516,7 +372,7 @@
             "The Classic Cuts Deli®"
           ],
           [
-            "Black Bean Hummus",
+            "Garlic Hummus",
             "The Classic Cuts Deli®"
           ]
         ]
@@ -525,24 +381,32 @@
         "Entrées",
         [
           [
-            "Picadillo (Latin-Style Ground Turkey)",
-            "Uncharted, Free Style™"
+            "Seasoned Grilled Chicken Breast",
+            "Free Style™"
           ],
           [
-            "Rotisserie Citrus Turkey Breast",
+            "Spinach and Artichoke-Stuffed Portobello",
+            "The Main Ingredient®"
+          ],
+          [
+            "Montreal Chicken Sandwich",
             "The Classic Cuts Deli®"
           ],
           [
-            "Soy Sauce-Roasted Tofu (GF)",
+            "Sweet Chili Tofu",
             "Improvisations®"
           ],
           [
-            "Cuban Black Bean Stuffed Tomatoes",
-            "Uncharted"
+            "Pasta Alfredo with Chicken and Broccoli",
+            "The Main Ingredient®"
           ],
           [
-            "Ham and Cheese Sandwich",
+            "Chicken, Bacon, and Ranch Wrap",
             "The Classic Cuts Deli®"
+          ],
+          [
+            "Blackened Chicken Breast",
+            "Improvisations®"
           ]
         ]
       ],
@@ -551,35 +415,23 @@
         [
           [
             "White Rice",
-            "Free Style™"
-          ],
-          [
-            "Marinara Sauce",
-            "Trattoria"
-          ],
-          [
-            "Beef and Italian Sausage Bolognese Sauce",
-            "Trattoria"
-          ],
-          [
-            "Maduros Fritos (Dominican Fried Sweet Plantains)",
-            "Uncharted"
-          ],
-          [
-            "Strawberry Kiwi Juice",
-            "Splashes"
-          ],
-          [
-            "Sautéed Spinach",
             "Free Style™, Trattoria"
+          ],
+          [
+            "Grilled Zucchini and Yellow Squash",
+            "The Main Ingredient®"
           ],
           [
             "Pasta",
             "Trattoria"
           ],
           [
-            "Rice Pilaf with Mushrooms",
-            "Uncharted"
+            "Sautéed Spinach",
+            "Free Style™, Trattoria"
+          ],
+          [
+            "Marinara Sauce",
+            "Trattoria"
           ],
           [
             "Roasted Vegetables",
@@ -595,7 +447,155 @@
             "Improvisations®"
           ],
           [
-            "Rice Pudding",
+            "100% Apple Juice",
+            "Splashes"
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "tab": "Tue",
+    "name": "Tuesday, November 17",
+    "stations": [
+      [
+        "Soups",
+        [
+          [
+            "Thai Coconut Chicken Noodle Soup",
+            "Ladle & Co."
+          ],
+          [
+            "Creamy Tomato-Basil Soup",
+            "Ladle & Co."
+          ]
+        ]
+      ],
+      [
+        "Salads",
+        [
+          [
+            "Pesto Pasta Salad",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Build-Your-Own Harvest Salad",
+            "Improvisations®"
+          ],
+          [
+            "Chili Lo Mein Noodle Salad",
+            "Improvisations®"
+          ],
+          [
+            "Tuna Salad with Sweet Relish",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Sweet Autumn Kale Salad",
+            "Improvisations®"
+          ]
+        ]
+      ],
+      [
+        "Deli",
+        [
+          [
+            "Pepperoni",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Pepper Jack Cheese",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Swiss Cheese",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Garlic Hummus",
+            "The Classic Cuts Deli®"
+          ]
+        ]
+      ],
+      [
+        "Entrées",
+        [
+          [
+            "Grilled BBQ Chicken Thighs",
+            "Free Style™"
+          ],
+          [
+            "Baked BBQ Chicken Thighs",
+            "Craft BBQ"
+          ],
+          [
+            "Chicken, Bacon, and Ranch Wrap",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Blackened Chicken Breast",
+            "Improvisations®"
+          ],
+          [
+            "Steak and Cheese Burrito",
+            "Trattoria"
+          ],
+          [
+            "BBQ Seitan Cutlets",
+            "Craft BBQ"
+          ],
+          [
+            "Montreal Chicken Sandwich",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Sweet Chili Tofu",
+            "Improvisations®"
+          ]
+        ]
+      ],
+      [
+        "Sides and Vegetables",
+        [
+          [
+            "Seasoned Green Beans",
+            "Craft BBQ, Free Style™"
+          ],
+          [
+            "Marinara Sauce",
+            "Trattoria"
+          ],
+          [
+            "Mexican-Style Street Corn Casserole",
+            "Trattoria"
+          ],
+          [
+            "Roasted Vegetables",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Roasted Potatoes",
+            "Free Style™"
+          ],
+          [
+            "Pasta",
+            "Trattoria"
+          ],
+          [
+            "French Fries",
+            "Craft BBQ"
+          ]
+        ]
+      ],
+      [
+        "Desserts",
+        [
+          [
+            "Assorted Fresh-Cut Fruit",
+            "Improvisations®"
+          ],
+          [
+            "Funnel Cakes",
             "P.S."
           ],
           [
@@ -612,17 +612,26 @@
   },
   {
     "tab": "Wed",
-    "name": "Wednesday, November 11",
+    "name": "Wednesday, November 18",
     "stations": [
+      [
+        "Today's Menu Features",
+        [
+          [
+            "Cuisine from Thailand",
+            "Uncharted"
+          ]
+        ]
+      ],
       [
         "Soups",
         [
           [
-            "Chicken Noodle Soup",
+            "Thai Coconut Chicken Noodle Soup",
             "Ladle & Co."
           ],
           [
-            "Vegetable Barley Soup",
+            "Creamy Tomato-Basil Soup",
             "Ladle & Co."
           ]
         ]
@@ -631,23 +640,23 @@
         "Salads",
         [
           [
-            "Coleslaw",
+            "Pesto Pasta Salad",
             "The Classic Cuts Deli®"
           ],
           [
-            "Build-Your-Own Tex-Mex Salad",
+            "Build-Your-Own Harvest Salad",
             "Improvisations®"
           ],
           [
-            "Spiced Lentil Salad",
+            "Chili Lo Mein Noodle Salad",
             "Improvisations®"
           ],
           [
-            "Southwestern Pasta Salad",
+            "Tuna Salad with Sweet Relish",
             "The Classic Cuts Deli®"
           ],
           [
-            "Curried Autumn Freekeh Salad",
+            "Sweet Autumn Kale Salad",
             "Improvisations®"
           ]
         ]
@@ -656,11 +665,11 @@
         "Deli",
         [
           [
-            "Corned Beef",
+            "Pepperoni",
             "The Classic Cuts Deli®"
           ],
           [
-            "Havarti Cheese",
+            "Pepper Jack Cheese",
             "The Classic Cuts Deli®"
           ],
           [
@@ -668,7 +677,7 @@
             "The Classic Cuts Deli®"
           ],
           [
-            "Black Bean Hummus",
+            "Garlic Hummus",
             "The Classic Cuts Deli®"
           ]
         ]
@@ -677,27 +686,35 @@
         "Entrées",
         [
           [
-            "Baked Chicken Breast",
-            "Uncharted, Free Style™"
+            "Seasoned Ground Beef",
+            "Free Style™"
           ],
           [
-            "Baked Tofu",
+            "Kaeng Pa Neua (Country-Style Curry with Ground Beef and Green Beans)",
             "Uncharted"
           ],
           [
-            "Rotisserie Citrus Turkey Breast",
+            "Chicken, Bacon, and Ranch Wrap",
             "The Classic Cuts Deli®"
           ],
           [
-            "Blackened Tilapia",
+            "Blackened Chicken Breast",
+            "Improvisations®"
+          ],
+          [
+            "Jerk Chicken Pasta",
             "Trattoria"
           ],
           [
-            "Ham and Cheese Sandwich",
+            "Green Chile Tofu and Mushrooms",
+            "Uncharted"
+          ],
+          [
+            "Montreal Chicken Sandwich",
             "The Classic Cuts Deli®"
           ],
           [
-            "Soy Sauce-Roasted Tofu (GF)",
+            "Sweet Chili Tofu",
             "Improvisations®"
           ]
         ]
@@ -706,15 +723,15 @@
         "Sides and Vegetables",
         [
           [
-            "Steamed Corn",
+            "Jasmine Rice",
             "Uncharted, Free Style™"
           ],
           [
-            "Steamed Peas",
-            "Free Style™, Trattoria"
+            "Marinara Sauce",
+            "Trattoria"
           ],
           [
-            "Pasta",
+            "Roasted Corn on the Cob",
             "Trattoria"
           ],
           [
@@ -722,20 +739,16 @@
             "The Classic Cuts Deli®"
           ],
           [
-            "White Rice",
+            "Corn on the Cob",
             "Free Style™"
           ],
           [
-            "Marinara Sauce",
+            "Pasta",
             "Trattoria"
           ],
           [
-            "Yuca Fries",
+            "Green Curry Butternut Squash",
             "Uncharted"
-          ],
-          [
-            "Strawberry Kiwi Juice",
-            "Splashes"
           ]
         ]
       ],
@@ -756,26 +769,17 @@
   },
   {
     "tab": "Thu",
-    "name": "Thursday, November 12",
+    "name": "Thursday, November 19",
     "stations": [
-      [
-        "Specials",
-        [
-          [
-            "Educational Seasonings: Cabbage",
-            "Seasonings"
-          ]
-        ]
-      ],
       [
         "Soups",
         [
           [
-            "Chicken Noodle Soup",
+            "Thai Coconut Chicken Noodle Soup",
             "Ladle & Co."
           ],
           [
-            "Vegetable Barley Soup",
+            "Creamy Tomato-Basil Soup",
             "Ladle & Co."
           ]
         ]
@@ -784,23 +788,23 @@
         "Salads",
         [
           [
-            "Coleslaw",
+            "Pesto Pasta Salad",
             "The Classic Cuts Deli®"
           ],
           [
-            "Build-Your-Own Tex-Mex Salad",
+            "Build-Your-Own Harvest Salad",
             "Improvisations®"
           ],
           [
-            "Spiced Lentil Salad",
+            "Thai Rice Salad (GF)",
             "Improvisations®"
           ],
           [
-            "Southwestern Pasta Salad",
+            "Tuna Salad with Sweet Relish",
             "The Classic Cuts Deli®"
           ],
           [
-            "Curried Autumn Freekeh Salad",
+            "Spicy Korean Cucumber Salad",
             "Improvisations®"
           ]
         ]
@@ -809,11 +813,11 @@
         "Deli",
         [
           [
-            "Corned Beef",
+            "Pepperoni",
             "The Classic Cuts Deli®"
           ],
           [
-            "Havarti Cheese",
+            "Pepper Jack Cheese",
             "The Classic Cuts Deli®"
           ],
           [
@@ -821,7 +825,7 @@
             "The Classic Cuts Deli®"
           ],
           [
-            "Black Bean Hummus",
+            "Garlic Hummus",
             "The Classic Cuts Deli®"
           ]
         ]
@@ -830,35 +834,27 @@
         "Entrées",
         [
           [
-            "Pasta with Marinara (GF)",
-            "Free Style™"
+            "House-Roasted Turkey Breast",
+            "The Main Ingredient®, Free Style™"
           ],
           [
-            "Sloppy Joes",
-            "The Main Ingredient®"
+            "Chicken, Bacon, and Ranch Wrap",
+            "The Classic Cuts Deli®"
           ],
           [
-            "Chipotle-Grilled Chicken Breast",
+            "Blackened Chicken Breast",
+            "Improvisations®"
+          ],
+          [
+            "Honey-Glazed Ham",
             "Trattoria"
           ],
           [
-            "Rotisserie Citrus Turkey Breast",
+            "Montreal Chicken Sandwich",
             "The Classic Cuts Deli®"
           ],
           [
-            "Seasoned Ground Beef",
-            "Free Style™"
-          ],
-          [
-            "Mushroom Sloppy Joes",
-            "The Main Ingredient®"
-          ],
-          [
-            "Ham and Cheese Sandwich",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Soy Sauce-Roasted Tofu (GF)",
+            "Sweet Chili Tofu",
             "Improvisations®"
           ]
         ]
@@ -867,27 +863,39 @@
         "Sides and Vegetables",
         [
           [
-            "Steamed Lima Beans",
+            "Seasoned Green Beans",
             "The Main Ingredient®, Free Style™"
           ],
           [
-            "Roasted Red Potatoes",
+            "Mashed Potatoes",
+            "Free Style™"
+          ],
+          [
+            "Parmesan Mashed Potatoes",
+            "The Main Ingredient®"
+          ],
+          [
+            "Marinara Sauce",
+            "Trattoria"
+          ],
+          [
+            "Maple-Glazed Carrots with Fennel",
+            "Trattoria"
+          ],
+          [
+            "House-Made Cranberry Sauce",
+            "The Main Ingredient®, Free Style™"
+          ],
+          [
+            "Vegetarian Herbed Stuffing",
+            "The Main Ingredient®"
+          ],
+          [
+            "House-Made Turkey Gravy",
             "The Main Ingredient®"
           ],
           [
             "Pasta",
-            "Trattoria"
-          ],
-          [
-            "Strawberry Kiwi Juice",
-            "Splashes"
-          ],
-          [
-            "Steamed Cabbage",
-            "Free Style™, Trattoria"
-          ],
-          [
-            "Marinara Sauce",
             "Trattoria"
           ],
           [
@@ -904,156 +912,7 @@
             "Improvisations®"
           ],
           [
-            "100% Apple Juice",
-            "Splashes"
-          ]
-        ]
-      ]
-    ]
-  },
-  {
-    "tab": "Fri",
-    "name": "Friday, November 13",
-    "stations": [
-      [
-        "Specials",
-        [
-          [
-            "Bacon Pizza Bagels",
-            "The Main Ingredient®"
-          ]
-        ]
-      ],
-      [
-        "Soups",
-        [
-          [
-            "Chicken Noodle Soup",
-            "Ladle & Co."
-          ],
-          [
-            "Vegetable Barley Soup",
-            "Ladle & Co."
-          ]
-        ]
-      ],
-      [
-        "Salads",
-        [
-          [
-            "Coleslaw",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Build-Your-Own Tex-Mex Salad",
-            "Improvisations®"
-          ],
-          [
-            "Spiced Lentil Salad",
-            "Improvisations®"
-          ],
-          [
-            "Southwestern Pasta Salad",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Curried Autumn Freekeh Salad",
-            "Improvisations®"
-          ]
-        ]
-      ],
-      [
-        "Deli",
-        [
-          [
-            "Corned Beef",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Havarti Cheese",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Swiss Cheese",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Black Bean Hummus",
-            "The Classic Cuts Deli®"
-          ]
-        ]
-      ],
-      [
-        "Entrées",
-        [
-          [
-            "Baked Chicken Breast",
-            "Free Style™"
-          ],
-          [
-            "Grilled Tuscan Chicken Breast",
-            "Trattoria"
-          ],
-          [
-            "Rotisserie Citrus Turkey Breast",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Spinach and Tomato Pizza Bagel",
-            "The Main Ingredient®"
-          ],
-          [
-            "Ham and Cheese Sandwich",
-            "The Classic Cuts Deli®"
-          ],
-          [
-            "Soy Sauce-Roasted Tofu (GF)",
-            "Improvisations®"
-          ]
-        ]
-      ],
-      [
-        "Sides and Vegetables",
-        [
-          [
-            "Steamed Parsnips",
-            "The Main Ingredient®, Free Style™"
-          ],
-          [
-            "Assorted Roasted Vegetables",
-            "Free Style™, Trattoria"
-          ],
-          [
-            "Pasta",
-            "Trattoria"
-          ],
-          [
-            "Strawberry Kiwi Juice",
-            "Splashes"
-          ],
-          [
-            "Roasted Red Potatoes",
-            "Free Style™"
-          ],
-          [
-            "Marinara Sauce",
-            "Trattoria"
-          ],
-          [
-            "Roasted Vegetables",
-            "The Classic Cuts Deli®"
-          ]
-        ]
-      ],
-      [
-        "Desserts",
-        [
-          [
-            "Assorted Fresh-Cut Fruit",
-            "Improvisations®"
-          ],
-          [
-            "Banana Bread Pudding",
+            "Mini Pumpkin Pies With Graham Cracker Crust",
             "P.S."
           ],
           [
@@ -1067,6 +926,154 @@
         ]
       ]
     ]
+  },
+  {
+    "tab": "Fri",
+    "name": "Friday, November 20",
+    "stations": [
+      [
+        "Soups",
+        [
+          [
+            "Thai Coconut Chicken Noodle Soup",
+            "Ladle & Co."
+          ],
+          [
+            "Creamy Tomato-Basil Soup",
+            "Ladle & Co."
+          ]
+        ]
+      ],
+      [
+        "Salads",
+        [
+          [
+            "Pesto Pasta Salad",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Build-Your-Own Harvest Salad",
+            "Improvisations®"
+          ],
+          [
+            "Thai Rice Salad (GF)",
+            "Improvisations®"
+          ],
+          [
+            "Tuna Salad with Sweet Relish",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Spicy Korean Cucumber Salad",
+            "Improvisations®"
+          ]
+        ]
+      ],
+      [
+        "Deli",
+        [
+          [
+            "Pepperoni",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Pepper Jack Cheese",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Swiss Cheese",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Garlic Hummus",
+            "The Classic Cuts Deli®"
+          ]
+        ]
+      ],
+      [
+        "Entrées",
+        [
+          [
+            "Cuban Black Bean Stuffed Tomatoes",
+            "Free Style™"
+          ],
+          [
+            "BBQ Chicken Grilled Cheese",
+            "The Main Ingredient®"
+          ],
+          [
+            "Chicken, Bacon, and Ranch Wrap",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Blackened Chicken Breast",
+            "Improvisations®"
+          ],
+          [
+            "Grilled Cheese on Texas Toast",
+            "The Main Ingredient®"
+          ],
+          [
+            "Barbecue Ribs",
+            "Trattoria"
+          ],
+          [
+            "Montreal Chicken Sandwich",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Sweet Chili Tofu",
+            "Improvisations®"
+          ]
+        ]
+      ],
+      [
+        "Sides and Vegetables",
+        [
+          [
+            "Steamed Potatoes",
+            "Free Style™"
+          ],
+          [
+            "Steamed Collard Greens",
+            "The Main Ingredient®"
+          ],
+          [
+            "Pasta",
+            "Trattoria"
+          ],
+          [
+            "Roasted Vegetables",
+            "The Classic Cuts Deli®"
+          ],
+          [
+            "Roasted Corn",
+            "Free Style™"
+          ],
+          [
+            "Marinara Sauce",
+            "Trattoria"
+          ],
+          [
+            "Assorted Roasted Vegetables",
+            "Trattoria"
+          ]
+        ]
+      ],
+      [
+        "Desserts",
+        [
+          [
+            "Assorted Fresh-Cut Fruit",
+            "Improvisations®"
+          ],
+          [
+            "100% Apple Juice",
+            "Splashes"
+          ]
+        ]
+      ]
+    ]
   }
 ];
 
@@ -1075,9 +1082,10 @@
     var panel = document.getElementById("menu-panel");
     var dateEl = document.getElementById("menu-date");
     if (!tabs || !panel) return;
+    var days = LUNCH_DAYS;
     function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
     function show(i) {
-      var d = LUNCH_DAYS[i];
+      var d = days[i];
       Array.prototype.forEach.call(tabs.children, function (b, j) { b.setAttribute("aria-selected", j === i ? "true" : "false"); b.tabIndex = j === i ? 0 : -1; });
       dateEl.textContent = d.name;
       panel.setAttribute("aria-labelledby", "tab-" + i);
@@ -1092,17 +1100,27 @@
         row.appendChild(ul); panel.appendChild(row);
       });
     }
-    LUNCH_DAYS.forEach(function (d, i) {
+    function build() {
+    tabs.textContent = "";
+    days.forEach(function (d, i) {
       var b = el("button", "tab", d.tab); b.type = "button"; b.id = "tab-" + i; b.setAttribute("role", "tab");
       b.addEventListener("click", function () { show(i); });
       b.addEventListener("keydown", function (e) {
         var n = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : null;
-        if (n === null) return; n = (n + LUNCH_DAYS.length) % LUNCH_DAYS.length; show(n); tabs.children[n].focus();
+        if (n === null) return; n = (n + days.length) % days.length; show(n); tabs.children[n].focus();
       });
       tabs.appendChild(b);
     });
     var wd = new Date().getDay();
-    show(wd >= 1 && wd <= LUNCH_DAYS.length ? wd - 1 : 0);
+    show(wd >= 1 && wd <= days.length ? wd - 1 : 0);
+    }
+    build();
+    // A GitHub Action refreshes lunch.json from Sage Dining each week. If it loads, it replaces the menu typed above.
+    try {
+      fetch("lunch.json?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        if (Array.isArray(j) && j.length && j.every(function (d) { return d && d.tab && d.name && (d.closed || d.stations); })) { days = j; build(); }
+      }).catch(function () {});
+    } catch (e) {}
   })();
 
   // ---- BULLETIN BOARD ----
@@ -1190,6 +1208,9 @@
   window.addEventListener("resize", update);
   update();
 </script>
+
+</body>
+</html>
 
 </body>
 </html>
