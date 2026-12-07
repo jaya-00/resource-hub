@@ -1,0 +1,32 @@
+name: Update lunch menu
+
+on:
+  schedule:
+    - cron: "0 23 * * 0"
+    - cron: "0 11 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch the menu
+        run: python3 update_lunch.py
+      - name: Commit if it changed
+        run: |
+          if [ -n "$(git status --porcelain lunch.json)" ]; then
+            git config user.name "lunch-bot"
+            git config user.email "lunch-bot@users.noreply.github.com"
+            git add lunch.json
+            git commit -m "Update lunch menu"
+            git push
+          else
+            echo "No changes."
+          fi
