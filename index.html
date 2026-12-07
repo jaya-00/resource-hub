@@ -1010,6 +1010,12 @@
     show(wd >= 1 && wd <= days.length ? wd - 1 : 0);
     }
     build();
+    // A GitHub Action refreshes lunch.json from Sage Dining each week. If it loads, it replaces the menu typed above.
+    try {
+      fetch("lunch.json?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+        if (Array.isArray(j) && j.length && j.every(function (d) { return d && d.tab && d.name && (d.closed || d.stations); })) { days = j; build(); }
+      }).catch(function () {});
+    } catch (e) {}
   })();
 
   // ---- BULLETIN BOARD ----
