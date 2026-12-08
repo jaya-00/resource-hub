@@ -7,7 +7,11 @@
         "Specials",
         [
           [
-            "Vegetable Potsticker - please ask about ingredients and allergens",
+            "Sunflower Seed Butter and Jelly Sandwich",
+            "Special Events"
+          ],
+          [
+            "Chicken Wonton",
             "Trattoria"
           ],
           [
@@ -24,7 +28,7 @@
             "Ladle & Co."
           ],
           [
-            "Potato Soup",
+            "Creamy Tomato-Basil Soup",
             "Ladle & Co."
           ]
         ]
@@ -50,10 +54,6 @@
           ],
           [
             "Curried Autumn Freekeh Salad",
-            "Improvisations®"
-          ],
-          [
-            "Street Corn Salad",
             "Improvisations®"
           ]
         ]
@@ -132,8 +132,16 @@
             "Trattoria"
           ],
           [
+            "Assorted Potstickers",
+            "Trattoria"
+          ],
+          [
             "Roasted Vegetables",
             "The Classic Cuts Deli®"
+          ],
+          [
+            "Maple-Glazed Carrots with Fennel",
+            "Improvisations®"
           ],
           [
             "Strawberry Kiwi Juice",
@@ -172,6 +180,10 @@
       [
         "Specials",
         [
+          [
+            "Vegetable Potsticker - please ask about ingredients and allergens",
+            "Seasonings"
+          ],
           [
             "Carne en Palito (Ecuadorian Beef)",
             "Uncharted"
