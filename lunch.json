@@ -7,6 +7,10 @@
         "Specials",
         [
           [
+            "Vegetable Potsticker - please ask about ingredients and allergens",
+            "Seasonings"
+          ],
+          [
             "Sunflower Seed Butter and Jelly Sandwich",
             "Special Events"
           ],
@@ -140,10 +144,6 @@
             "The Classic Cuts Deli®"
           ],
           [
-            "Maple-Glazed Carrots with Fennel",
-            "Improvisations®"
-          ],
-          [
             "Strawberry Kiwi Juice",
             "Splashes"
           ]
@@ -180,10 +180,6 @@
       [
         "Specials",
         [
-          [
-            "Vegetable Potsticker - please ask about ingredients and allergens",
-            "Seasonings"
-          ],
           [
             "Carne en Palito (Ecuadorian Beef)",
             "Uncharted"
@@ -224,10 +220,6 @@
           ],
           [
             "Curried Autumn Freekeh Salad",
-            "Improvisations®"
-          ],
-          [
-            "Street Corn Salad",
             "Improvisations®"
           ]
         ]
@@ -290,7 +282,7 @@
             "Free Style™"
           ],
           [
-            "Marinara Sauce",
+            "Butternut Squash and Brussels Sprouts",
             "Trattoria"
           ],
           [
@@ -298,11 +290,11 @@
             "Trattoria"
           ],
           [
-            "Butternut Squash and Brussels Sprouts",
+            "Creamy Marinara",
             "Trattoria"
           ],
           [
-            "Tomato-Stuffed Portobellos",
+            "Steamed Corn",
             "Uncharted"
           ],
           [
@@ -310,12 +302,16 @@
             "Uncharted"
           ],
           [
-            "Steamed Corn",
+            "Tomato-Stuffed Portobellos",
             "Uncharted"
           ],
           [
             "Roasted Vegetables",
             "The Classic Cuts Deli®"
+          ],
+          [
+            "Maple-Glazed Carrots with Fennel",
+            "Improvisations®"
           ],
           [
             "Strawberry Kiwi Juice",
@@ -335,7 +331,7 @@
             "Splashes"
           ],
           [
-            "Fudge Brownies",
+            "Assorted Desserts",
             "P.S."
           ],
           [
@@ -362,6 +358,10 @@
       [
         "Specials",
         [
+          [
+            "Curry Beef Vegetable Lo Mein",
+            "Trattoria"
+          ],
           [
             "Orange Cranberry Wild Rice Salad",
             "Improvisations®"
@@ -398,10 +398,6 @@
           ],
           [
             "Curried Autumn Freekeh Salad",
-            "Improvisations®"
-          ],
-          [
-            "Street Corn Salad",
             "Improvisations®"
           ]
         ]
@@ -601,10 +597,6 @@
           [
             "Curried Autumn Freekeh Salad",
             "Improvisations®"
-          ],
-          [
-            "Street Corn Salad",
-            "Improvisations®"
           ]
         ]
       ],
@@ -761,10 +753,6 @@
           ],
           [
             "Curried Autumn Freekeh Salad",
-            "Improvisations®"
-          ],
-          [
-            "Street Corn Salad",
             "Improvisations®"
           ]
         ]
